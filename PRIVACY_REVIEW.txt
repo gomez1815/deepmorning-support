@@ -1,0 +1,23 @@
+PRIVACY REVIEW BEFORE PUBLISHING
+
+The existing privacy.html is deliberately not overwritten by this package.
+The original includes detailed device storage, calendar, Canvas, OCR, community,
+security and retention disclosures. Preserve them. Run update_privacy.py only
+against your actual existing file after checking its proposed new text.
+
+Confirm before publishing:
+- The Google scopes requested by sign-in and calendar connections; what fields
+  are returned, whether tokens are stored, and where.
+- Supabase and email delivery service names, Google / Apple account information,
+  retention/deletion behavior, and any third-party data access.
+- Whether the Limited Use, no sale, no ads and no general-purpose AI training
+  statements are accurate for every Google API integration.
+- Whether Google Calendar read-only, Canvas, OCR and community disclosures still
+  match the release. Do not claim unfinished features are available.
+- Update the policy's service provider, retention, security, and account deletion
+  sections if actual behavior has changed. Confirm the support email and date.
+
+The script adds an authentication section, updates the old email and date, and
+changes the top navigation while retaining all existing policy text. It is a draft
+for your review, not legal advice or an audit of your implementation. Keep the
+backup outside the public GitHub Pages repository (do not commit the .backup file).
